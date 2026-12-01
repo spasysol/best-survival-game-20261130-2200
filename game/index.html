@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERMOOR — Survive the Ashfall</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hud">
+    <div id="topbar">
+      <div id="title-block"><span id="game-title">EMBERMOOR</span><span id="subtitle">Survive the Ashfall</span></div>
+      <div id="bars">
+        <div class="bar" id="bar-hp"><label>❤ HEALTH</label><div class="track"><div class="fill hp"></div><span class="val"></span></div></div>
+        <div class="bar" id="bar-hunger"><label>🍖 HUNGER</label><div class="track"><div class="fill hunger"></div><span class="val"></span></div></div>
+        <div class="bar" id="bar-thirst"><label>💧 THIRST</label><div class="track"><div class="fill thirst"></div><span class="val"></span></div></div>
+        <div class="bar" id="bar-warmth"><label>🔥 WARMTH</label><div class="track"><div class="fill warmth"></div><span class="val"></span></div></div>
+        <div class="bar" id="bar-stamina"><label>⚡ STAMINA</label><div class="track"><div class="fill stamina"></div><span class="val"></span></div></div>
+      </div>
+      <div id="clock-block">
+        <div id="day-label">DAY 1</div>
+        <div id="clock-dial"><div id="sun-moon">☀</div></div>
+        <div id="time-label">Morning</div>
+        <div id="weather-label">Clear skies</div>
+        <div id="temp-label">18°C</div>
+      </div>
+    </div>
+    <div id="quests">
+      <div id="quests-title">📜 QUESTS — survive 5 days, light the Beacon</div>
+      <ul id="quest-list"></ul>
+    </div>
+    <div id="minimap-wrap"><canvas id="minimap" width="180" height="180"></canvas><div id="minimap-label">EMBERMOOR</div></div>
+    <div id="log"></div>
+    <div id="hotbar"></div>
+    <div id="hint">WASD move · Mouse aim + Click attack · E gather / chop / mine · Q eat · 1–9 hotbar · C craft · Tab bag · Shift sprint</div>
+    <div id="boss-bar" class="hidden"><label>👹 ASH TITAN</label><div class="track"><div class="fill boss"></div></div></div>
+    <div id="toast"></div>
+  </div>
+  <div id="panel" class="hidden">
+    <div id="panel-title">🎒 BACKPACK</div>
+    <div id="panel-tabs"><button data-tab="bag" class="active">Bag</button><button data-tab="craft">Craft</button><button data-tab="skills">Skills</button></div>
+    <div id="panel-body"></div>
+    <div id="panel-close">Close [Tab / C]</div>
+  </div>
+  <div id="screen" class="overlay">
+    <div id="screen-inner"></div>
+  </div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
